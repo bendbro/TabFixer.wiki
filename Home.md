@@ -1,4 +1,5 @@
-Build a TabFixer.jar and run 
+Build a TabFixer.jar and run
+
 `cat filename.ext | java -jar TabFixer.jar > filename.ext.fixed`
 
 TabFixer relies exclusively on open and close brackets to pick the tab level, so it will transform things like this
